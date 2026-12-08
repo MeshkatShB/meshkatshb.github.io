@@ -42,4 +42,9 @@ I supported [six courses as a teaching assistant]({{ '/teaching/' | relative_url
 - **[`remote-embedding`](https://github.com/MeshkatShB/remote-embedding):** I created this [PyPI package](https://pypi.org/project/remote-embedding/) to share one embedding model across applications through a FastAPI service and LangChain client, reducing GPU memory use from approximately **9 GB to 3 GB (67%)**. It supports CPU/GPU batching, request timeouts, dimension validation, and connection cleanup.
 - **[Google LangExtract](https://github.com/google/langextract):** Added Llama.cpp support for local information extraction on CPUs and improved extraction visualization for Persian, Chinese, and Japanese.
 - **[browser-use WebUI](https://github.com/browser-use/web-ui):** Improved default LLM configurations, settings, configuration warnings, runtime stability, and CLI documentation.
-- **Learning resources:** I maintain [LangChain Zero to Mastery](https://github.com/MeshkatShB/langchain-zero-to-mastery) and [LLM Zero to Mastery](https://github.com/MeshkatShB/llm-zero-to-mastery), two tutorial repositories with practical implementations for LangChain and LLM development.
+
+## Tutorials and Videos
+
+I publish educational videos on YouTube. My two tutorial repositories cover LangChain and LLM development through hands-on examples.
+
+[Watch on YouTube](https://www.youtube.com/@{{ site.author.youtube }}) | [LangChain Zero to Mastery](https://github.com/MeshkatShB/langchain-zero-to-mastery) | [LLM Zero to Mastery](https://github.com/MeshkatShB/llm-zero-to-mastery)
