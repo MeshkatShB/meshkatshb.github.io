@@ -3,6 +3,7 @@ title: "CRM Case Retrieval and Analytics Agents"
 excerpt: "AI agents and analytics sidecars for semantic CRM case retrieval, quality scoring, topic clustering, and operational insight."
 collection: portfolio
 priority: 4
+permalink: /portfolio/CRMAnalyticsAgents/
 ---
 
 I implemented CRM agents and analytics products around resolved support cases, turning historical service data into a searchable and analyzable knowledge layer.
@@ -19,7 +20,7 @@ I implemented CRM agents and analytics products around resolved support cases, t
 
 ## Outcome
 
-The system helps support teams retrieve relevant past cases, understand recurring issues, score service quality, and identify patterns across customer and operational data.
+The Dynamics 365 copilot reduced natural-language case reporting from about five minutes to one minute. I also built a separate case-routing workflow that combines structured LLM triage with deterministic skill and capacity matching. Experts can accept assignments or reject them with feedback so the case can be reassigned.
 
 ## Technologies
 

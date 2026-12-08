@@ -13,9 +13,9 @@ The application was designed for internal enterprise data where users often know
 
 - Extracted structured search intent from natural-language prompts.
 - Mapped user requests to OracleDB fields and filters.
-- Improved extraction quality with Qwen3:8B fine-tuning and LangExtract-style prompting.
-- Improved user satisfaction by nearly 30% by reducing manual field selection and query friction.
+- Worked on schema-aware extraction and structured prompting to reduce manual field selection.
+- Fine-tuned [Qwen3 0.6B and 4B models]({{ '/portfolio/qwen3-fine-tuning/' | relative_url }}) for Persian query extraction and packaged them for local inference.
 
 ## Technologies
 
-Python, OracleDB, local LLMs, Qwen3:8B fine-tuning, information extraction, structured search, and prompt evaluation.
+Python, OracleDB, Qwen3, PEFT, Ollama, information extraction, and structured search.

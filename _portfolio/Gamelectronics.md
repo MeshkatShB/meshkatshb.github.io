@@ -1,23 +1,32 @@
 ---
-title: "Enterprise Local AI Agents at Gam Electronics"
-excerpt: "Production-ready local AI agents for document search, CRM workflows, messaging systems, OCR, analytics, and enterprise automation."
+title: "Enterprise AI at Gam Electronics"
+excerpt: "Built an AI hub with specialist agents, model routing, reusable skills, and approval workflows. Delivered measurable improvements in enterprise search and CRM reporting."
 collection: portfolio
 priority: 1
+permalink: /portfolio/Gamelectronics/
 ---
 
-At Gam Electronics, I build local-first AI systems for enterprise workflows where privacy, permissions, retrieval quality, and operational reliability matter as much as model quality.
+As a Senior AI Engineer on the Almas team, I lead AI enablement for the Production team and work with leaders in Sales, Support, HR, and Production to turn business requirements into deployable tools. My work spans internal tools serving 1 to 15 users each and features in customer products with up to 10,000 users.
 
-The work spans agentic AI platforms, protected document search, Microsoft CRM/Dynamics 365 integrations, OCR pipelines, OracleDB-backed applications, and productivity agents connected to organizational messaging and email systems.
+## AI Platform and Integrations
+
+- Built an enterprise AI hub with specialist-agent dispatch, reusable skills, local and cloud model routing, human approval, evaluation gates, and execution traces.
+- Developed MCP connectors for Dynamics CRM, Jira, TFS, and Exchange. Piloted a central server with OAuth and PKCE for authenticated access.
+- Automated CRM case routing with structured LLM triage and deterministic skill and capacity matching. The workflow supports expert acceptance, rejection feedback, and reassignment.
+
+## Measured Outcomes
+
+- Delivered permission-controlled letter search with cited responses in under **15 seconds** and approximately **99% accuracy on a 100-question evaluation**.
+- Built a Dynamics 365 copilot that reduced CRM reporting time from roughly **5 minutes to 1 minute**.
+- Engineered OCR and incremental indexing for a correspondence archive of **250,000+ records**. Added batch processing for scanned TIFFs and scan-to-Word conversion that preserves tables and page structure.
 
 ## Highlights
 
-- Built a fully local enterprise RAG agent platform using reasoning models, company documents, MCP/A2A-style tool catalogs, agent cards, manual LangChain tool-calling loops, streamed responses, conversation memory, and tool-call traces.
-- Integrated AI agents with RocketChat, Zulip, Microsoft CRM/Dynamics 365, Exchange/EWS, Oracle-backed internal document systems, and support-case workflows.
-- Engineered an access-controlled letter-search agent with Exchange login, Oracle email-to-user mapping, per-letter permission checks, full-text reconstruction from Milvus chunks, source previews, and feedback analytics.
-- Developed OCR pipelines with DeepSeek-OCR and other OCR/VLM models for 250k+ OracleDB document records, each containing multiple scanned pages.
+- Built Persian writing and summarization APIs for correspondence, plus local speech workflows for support calls and meeting minutes with proposed Jira actions.
+- Built product-help and document-review assistants that link to source passages and flag unsupported claims or contradictions.
 - Improved retrieval quality with dense + BM25 hybrid search, multi-concept AND ranking, adaptive score thresholds, Persian exact-match boosts, duplicate-chunk cleanup, indexed-letter discovery, and nightly incremental indexing jobs.
 - Built CRM resolved-case agents and analytics tools for semantic case retrieval, full case-detail loading, relative-date filters, service/case quality scoring, expert feedback management, aggregate statistics, topic clusters, and Shamsi metadata repair.
-- Developed productivity agents for invoice generation, meeting-minutes generation from audio, page-aware browser workflows, task import, follow-up email generation, stand-up summaries, and email RAG over indexed inbox content.
+- Delivered assistants for contract, sales, and proposal work with read-only data access. Automated monitoring intake and added approval checkpoints for actions in CRM and Jira.
 
 ## Technologies
 

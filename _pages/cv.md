@@ -6,10 +6,11 @@ permalink: /cv/
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta http-equiv="refresh" content="0; url=https://meshkatshb.github.io/files/Meshkat_Shariat_Bagheri_CV.pdf" />
-    <title>Redirecting to CV</title>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content="0; url={{ '/files/Meshkat_Shariat_Bagheri_CV.pdf' | relative_url }}" />
+    <title>Meshkat Shariat Bagheri | Resume</title>
 </head>
 <body>
-    <p>If you are not redirected automatically, follow this <a href="https://meshkatshb.github.io/files/Meshkat_Shariat_Bagheri_CV.pdf">link to my CV</a>.</p>
+    <p><a href="{{ '/files/Meshkat_Shariat_Bagheri_CV.pdf' | relative_url }}">Download my resume (PDF)</a></p>
 </body>
 </html>
